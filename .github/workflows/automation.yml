@@ -3,7 +3,7 @@ name: Run Automation After Merge
 on:
   pull_request:
     branches:
-      - master
+      - main
     types:
       - closed
 
