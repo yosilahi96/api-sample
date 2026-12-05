@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "test": "cucumber-js"
+    "test": "cucumber-js --format progress --format html:cucumber-report.html"
   },
   "devDependencies": {
     "@cucumber/cucumber": "^11.3.0",
